@@ -1,0 +1,32 @@
+for prisma install & bcrypt & nextauth
+
+-- npm install prisma @prisma/client
+-- npx prisma init
+-- npm install next-auth
+-- npm install bcrypt
+
+then add .env for postgres connect
+-- DATABASE_URL="postgresql://username:password@localhost:5432/dbname"
+
+then in prisma/schema.prisma file
+-- Add the connection and table schema 
+
+  generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(uuid())
+  name      String?
+  email     String   @unique
+  password  String
+  createdAt DateTime @default(now())
+}
+
+after adding table and connection this for migrate
+-- npx prisma migrate dev --name init
