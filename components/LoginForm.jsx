@@ -15,7 +15,7 @@ export default function LoginForm() {
         </p>
       )}
 
-      <label className="input validator input_cont">
+      <label className="input validator input_cont w-full">
         <svg
           className="h-[1em] opacity-50"
           xmlns="http://www.w3.org/2000/svg"
@@ -35,7 +35,7 @@ export default function LoginForm() {
         <input type="email" name="email" placeholder="mail@site.com" required />
       </label>
       <div className="validator-hint hidden">Enter valid email address</div>
-      <label className="input validator input_cont">
+      <label className="input validator input_cont w-full">
         <svg
           className="h-[1em] opacity-50"
           xmlns="http://www.w3.org/2000/svg"

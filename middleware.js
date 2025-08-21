@@ -16,7 +16,7 @@ export default async function middleware(req) {
   const isProtectedRoute = protecdedRoutes.some((r) =>
     currentPath.startsWith(r)
   );
-  const isAuthRoute = authRoutes.includes(currentPath);
+  const isAuthRoute = authRoutes.some((r) => currentPath.startsWith(r));
 
   const cookiesStore = await cookies();
   const sessionCookie = cookiesStore.get("session")?.value;

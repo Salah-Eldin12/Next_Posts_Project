@@ -34,11 +34,12 @@ export default function BtnCleintAc({
       <button
         type="submit"
         disabled={pending}
-        className={
+        className={`btn
+        ${
           style
-            ? style
-            : "btn bg-red-300 text-red-600 rounded-lg font-semibold flex items-center gap-2 text-sm "
-        }
+            ? "btn-secondary"
+            : "btn-danger font-semibold flex items-center gap-2 text-sm "
+        }`}
       >
         {pending ? (
           <span className="loading loading-sm " />

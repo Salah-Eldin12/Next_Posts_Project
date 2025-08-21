@@ -10,15 +10,15 @@ export default function RegisterForm() {
   return (
     <form
       action={action}
-      className="flex flex-col gap-8 w-full justify-center h-full"
+      className="flex flex-col gap-8 w-full justify-center h-full "
     >
       {state?.error && (
         <p className="text-red-700 py-2 text-center bg-red-300">
           {state?.error}
         </p>
       )}
-      <div className="inputs_container flex flex-col gap-4">
-        <label className="input validator input_cont ">
+      <div className="inputs_container flex flex-col gap-4 w-full">
+        <label className="input validator input_cont w-full ">
           <svg
             className="h-[1em] opacity-50"
             xmlns="http://www.w3.org/2000/svg"
@@ -51,7 +51,7 @@ export default function RegisterForm() {
           <br />
           containing only letters, numbers or dash
         </p>
-        <label className="input validator input_cont">
+        <label className="input validator input_cont w-full">
           <svg
             className="h-[1em] opacity-50"
             xmlns="http://www.w3.org/2000/svg"
@@ -76,7 +76,7 @@ export default function RegisterForm() {
           />
         </label>
         <div className="validator-hint hidden">Enter valid email address</div>
-        <label className="input validator input_cont">
+        <label className="input validator input_cont w-full">
           <svg
             className="h-[1em] opacity-50"
             xmlns="http://www.w3.org/2000/svg"

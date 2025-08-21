@@ -9,7 +9,7 @@ export default function VerifyEmailCont({ name }) {
   const handleRefresh = () => {
     window.location.reload();
   };
-  
+
   return (
     <>
       <h1 className="text-2xl text-blue-900 font-bold">
@@ -32,8 +32,8 @@ export default function VerifyEmailCont({ name }) {
         <BtnCleintAc
           send={send}
           setSend={setSend}
-          style="text-base bg-blue-900"
           text={!send ? "verify email" : "Resend link"}
+          style={true}
           type="verifyEmail"
           userName={userName}
         />
